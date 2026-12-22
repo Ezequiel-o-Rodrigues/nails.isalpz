@@ -1,0 +1,8 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "nails-isalpz",
+  "compatibility_date": "2025-03-08",
+  "assets": {
+    "directory": "./"
+  }
+}
