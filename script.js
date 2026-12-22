@@ -1,12 +1,14 @@
 // Replace this sample number with the professional's WhatsApp number, including country code.
-const whatsappNumber = "5511999999999";
+const whatsappNumber = "556499067960";
 const defaultMessage = "Olá! Gostaria de saber mais sobre os serviços e agendar um horário.";
 
 document.querySelectorAll("[data-whatsapp], [data-whatsapp-service]").forEach((link) => {
   const service = link.dataset.whatsappService;
-  const message = service
-    ? `Olá! Tenho interesse no serviço de ${service}. Podemos conversar sobre horários?`
-    : defaultMessage;
+  const message =
+    link.dataset.whatsappMessage ||
+    (service
+      ? `Olá! Tenho interesse no serviço de ${service}. Podemos conversar sobre horários?`
+      : defaultMessage);
 
   link.href = `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(message)}`;
   link.target = "_blank";
