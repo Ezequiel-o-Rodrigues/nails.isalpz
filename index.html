@@ -1,0 +1,280 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Conheça o trabalho, os serviços e a trajetória da nail designer. Agende seu horário pelo WhatsApp."
+    />
+    <meta name="theme-color" content="#f7f3ed" />
+    <title>Ana Martins | Nail designer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="wordmark" href="#inicio" aria-label="Ana Martins, início">
+        <span class="wordmark-name">ana martins</span>
+        <span class="wordmark-role">NAIL DESIGNER</span>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span class="sr-only">Abrir menu</span>
+        <span></span>
+        <span></span>
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="Navegação principal">
+        <a href="#sobre">Sobre mim</a>
+        <a href="#servicos">Serviços</a>
+        <a href="#trabalhos">Portfólio</a>
+        <a href="#avaliacoes">Avaliações</a>
+        <a class="nav-cta" data-whatsapp href="#">Agendar horário <span aria-hidden="true">↗</span></a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" id="inicio">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="eyebrow-line"></span> Cuidado que floresce em você</p>
+          <h1>Unhas feitas com <em>intenção</em> e carinho.</h1>
+          <p class="hero-description">
+            Um espaço para desacelerar, cuidar de você e sair com unhas que têm tudo a ver com a sua personalidade.
+          </p>
+          <div class="hero-actions">
+            <a class="button button-dark" data-whatsapp href="#">Agende seu momento <span aria-hidden="true">↗</span></a>
+            <a class="text-link" href="#servicos">Conheça os serviços <span aria-hidden="true">↓</span></a>
+          </div>
+          <div class="hero-note">
+            <span class="note-mark" aria-hidden="true">✳</span>
+            <p>Seu tempo. Seu estilo. Seu cuidado.</p>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <img
+            src="https://images.unsplash.com/photo-1604654894610-df63bc536371?auto=format&fit=crop&w=1200&q=85"
+            alt="Detalhe de unhas cuidadas em tons naturais"
+            fetchpriority="high"
+          />
+          <div class="hero-stamp" aria-label="Beleza em cada detalhe">
+            <span>beleza</span>
+            <span class="stamp-star" aria-hidden="true">✳</span>
+            <span>em cada detalhe</span>
+          </div>
+          <span class="image-caption">A beleza mora nos detalhes</span>
+        </div>
+      </section>
+
+      <section class="intro-strip" aria-label="Diferenciais">
+        <p>Um atendimento pensado para você</p>
+        <span aria-hidden="true">✳</span>
+        <p>Técnica, delicadeza e expressão</p>
+        <span aria-hidden="true">✳</span>
+        <p>Seu momento de autocuidado</p>
+      </section>
+
+      <section class="section services-section" id="servicos">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Um cuidado para cada vontade</p>
+            <h2>Encontre o seu <em>próximo favorito.</em></h2>
+          </div>
+          <p class="heading-aside">
+            Do cuidado essencial ao acabamento especial, escolha o serviço que combina com o seu momento.
+          </p>
+        </div>
+        <div class="service-grid">
+          <article class="service-card">
+            <img
+              src="https://images.unsplash.com/photo-1632345031435-8727f6897d53?auto=format&fit=crop&w=900&q=85"
+              alt="Manicure com esmaltação em tom delicado"
+              loading="lazy"
+            />
+            <div class="service-card-body">
+              <span class="service-number">01 / CUIDADO ESSENCIAL</span>
+              <h3>Manicure</h3>
+              <p>Preparação cuidadosa das unhas, cuidado com as cutículas e esmaltação para um acabamento bonito e bem-feito.</p>
+              <a class="text-link" data-whatsapp-service="Manicure" href="#">Quero esse cuidado <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+          <article class="service-card">
+            <img
+              src="https://images.unsplash.com/photo-1610992015732-2449b76344bc?auto=format&fit=crop&w=900&q=85"
+              alt="Unhas com esmaltação em gel"
+              loading="lazy"
+            />
+            <div class="service-card-body">
+              <span class="service-number">02 / COR & DURABILIDADE</span>
+              <h3>Esmaltação em gel</h3>
+              <p>Brilho intenso e acabamento uniforme para quem busca praticidade. A duração varia conforme os cuidados e a rotina.</p>
+              <a class="text-link" data-whatsapp-service="Esmaltação em gel" href="#">Quero esse cuidado <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+          <article class="service-card">
+            <img
+              src="https://images.unsplash.com/photo-1604902396830-aca29e19b067?auto=format&fit=crop&w=900&q=85"
+              alt="Unhas alongadas com acabamento elegante"
+              loading="lazy"
+            />
+            <div class="service-card-body">
+              <span class="service-number">03 / FORMATO & EXPRESSÃO</span>
+              <h3>Alongamento</h3>
+              <p>Mais comprimento e liberdade para escolher o formato. A técnica ideal é definida após avaliar suas unhas e preferências.</p>
+              <a class="text-link" data-whatsapp-service="Alongamento" href="#">Quero esse cuidado <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+        </div>
+        <div class="services-cta">
+          <p>Não sabe qual serviço escolher? Vamos conversar.</p>
+          <a class="button button-dark" data-whatsapp href="#">Marque seu horário pelo WhatsApp <span aria-hidden="true">↗</span></a>
+        </div>
+      </section>
+
+      <section class="about-section" id="sobre">
+        <div class="about-image">
+          <img
+            src="https://images.unsplash.com/photo-1610992015732-2449b76344bc?auto=format&fit=crop&w=1100&q=85"
+            alt="Detalhe de mãos com unhas cuidadas"
+            loading="lazy"
+          />
+          <div class="image-label">Feito com calma, cuidado e intenção</div>
+        </div>
+        <div class="about-copy">
+          <p class="eyebrow">Prazer, sou a Ana</p>
+          <h2>Beleza também é se sentir <em>bem cuidada.</em></h2>
+          <p>
+            Acredito que cada atendimento merece atenção de verdade. Meu trabalho une técnica e sensibilidade para que você se sinta confortável, ouvida e confiante com o resultado.
+          </p>
+          <p>
+            Aqui, cada detalhe importa: da conversa sobre o que você gosta ao cuidado com a saúde e a beleza das suas unhas.
+          </p>
+          <a class="button button-outline" data-whatsapp href="#">Vamos marcar? <span aria-hidden="true">↗</span></a>
+        </div>
+      </section>
+
+      <section class="section journey-section" id="trajetoria">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Minha trajetória</p>
+            <h2>Aprender, praticar, <em>aperfeiçoar.</em></h2>
+          </div>
+          <p class="heading-aside">
+            Uma profissão construída com dedicação e vontade de fazer cada vez melhor.
+          </p>
+        </div>
+        <div class="journey-list">
+          <article class="journey-item">
+            <span class="journey-year">[ANO]</span>
+            <div>
+              <h3>Início da jornada</h3>
+              <p>[Conte como começou sua trajetória na área da beleza e o que despertou sua paixão pelas unhas.]</p>
+            </div>
+            <span class="journey-icon" aria-hidden="true">↗</span>
+          </article>
+          <article class="journey-item">
+            <span class="journey-year">[ANO]</span>
+            <div>
+              <h3>Formação e especializações</h3>
+              <p>[Inclua cursos, técnicas aprendidas e certificações relevantes para o seu trabalho.]</p>
+            </div>
+            <span class="journey-icon" aria-hidden="true">↗</span>
+          </article>
+          <article class="journey-item">
+            <span class="journey-year">[ANO]</span>
+            <div>
+              <h3>Atendimento com identidade própria</h3>
+              <p>[Conte sobre sua experiência profissional, seu espaço e o que torna seu atendimento especial.]</p>
+            </div>
+            <span class="journey-icon" aria-hidden="true">↗</span>
+          </article>
+        </div>
+      </section>
+
+      <section class="portfolio-section" id="trabalhos">
+        <div class="portfolio-top">
+          <div>
+            <p class="eyebrow">Um pouco do meu trabalho</p>
+            <h2>Detalhes que contam <em>histórias.</em></h2>
+          </div>
+          <p>Inspirações para você imaginar seu próximo visual. A galeria pode ser atualizada com fotos autorais dos seus atendimentos.</p>
+        </div>
+        <div class="portfolio-grid">
+          <figure class="portfolio-item portfolio-tall">
+            <img
+              src="https://images.unsplash.com/photo-1610992015732-2449b76344bc?auto=format&fit=crop&w=900&q=85"
+              alt="Inspiração de unhas em tom claro"
+              loading="lazy"
+            />
+            <figcaption>Clássico com leveza <span>01</span></figcaption>
+          </figure>
+          <figure class="portfolio-item">
+            <img
+              src="https://images.unsplash.com/photo-1632345031435-8727f6897d53?auto=format&fit=crop&w=900&q=85"
+              alt="Inspiração de manicure delicada"
+              loading="lazy"
+            />
+            <figcaption>O essencial, bem-feito <span>02</span></figcaption>
+          </figure>
+          <figure class="portfolio-item">
+            <img
+              src="https://images.unsplash.com/photo-1604654894610-df63bc536371?auto=format&fit=crop&w=900&q=85"
+              alt="Inspiração de unhas em vermelho"
+              loading="lazy"
+            />
+            <figcaption>Cor que expressa <span>03</span></figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="reviews-section" id="avaliacoes">
+        <div class="reviews-heading">
+          <p class="eyebrow">Palavras de quem já veio</p>
+          <h2>Carinho que volta em forma de <em>confiança.</em></h2>
+          <p>Adicione aqui avaliações autênticas do Perfil da Empresa no Google, com autorização dos clientes.</p>
+        </div>
+        <div class="review-grid">
+          <article class="review-card">
+            <div class="review-stars">[NOTA REAL] / 5 · Google</div>
+            <p class="review-quote">“[Insira aqui o texto de uma avaliação real publicada no Google.]”</p>
+            <div class="review-author"><span class="review-avatar">G</span><span><strong>[Nome da cliente]</strong><small>Avaliação do Google</small></span></div>
+          </article>
+          <article class="review-card review-card-featured">
+            <div class="review-stars">[NOTA REAL] / 5 · Google</div>
+            <p class="review-quote">“[Insira aqui outra avaliação real para compartilhar a experiência das suas clientes.]”</p>
+            <div class="review-author"><span class="review-avatar">G</span><span><strong>[Nome da cliente]</strong><small>Avaliação do Google</small></span></div>
+          </article>
+          <article class="review-card">
+            <div class="review-stars">[NOTA REAL] / 5 · Google</div>
+            <p class="review-quote">“[Escolha uma avaliação autêntica que represente o cuidado do seu atendimento.]”</p>
+            <div class="review-author"><span class="review-avatar">G</span><span><strong>[Nome da cliente]</strong><small>Avaliação do Google</small></span></div>
+          </article>
+        </div>
+        <p class="reviews-note">Textos, nomes e notas entre colchetes são espaços reservados — substitua por avaliações reais antes de publicar.</p>
+      </section>
+
+      <section class="booking-section" id="agendar">
+        <div class="booking-decoration" aria-hidden="true">✳</div>
+        <p class="eyebrow">Seu próximo momento começa aqui</p>
+        <h2>Vamos cuidar de você?</h2>
+        <p>Me conte o que você está imaginando. A gente encontra juntas o melhor horário e serviço para você.</p>
+        <a class="button button-light" data-whatsapp href="#">Agendar pelo WhatsApp <span aria-hidden="true">↗</span></a>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <a class="wordmark footer-wordmark" href="#inicio">
+        <span class="wordmark-name">ana martins</span>
+        <span class="wordmark-role">NAIL DESIGNER</span>
+      </a>
+      <p>Feito com carinho, para você se sentir ainda mais você.</p>
+      <a class="footer-top" href="#inicio">Voltar ao topo ↑</a>
+      <span class="copyright">© <span id="current-year"></span> Ana Martins</span>
+    </footer>
+    <a class="floating-whatsapp" data-whatsapp href="#" aria-label="Agende pelo WhatsApp">WA</a>
+  </body>
+</html>
