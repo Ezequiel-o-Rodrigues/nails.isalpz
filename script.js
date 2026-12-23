@@ -1,5 +1,5 @@
-// Replace this sample number with the professional's WhatsApp number, including country code.
-const whatsappNumber = "556499067960";
+// WhatsApp number with Brazil's country code.
+const whatsappNumber = "5564993067960";
 const defaultMessage = "Olá! Gostaria de saber mais sobre os serviços e agendar um horário.";
 
 document.querySelectorAll("[data-whatsapp], [data-whatsapp-service]").forEach((link) => {
